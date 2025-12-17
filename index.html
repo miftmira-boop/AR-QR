@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>AR QR</title>
+  <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+  <style>
+    body { margin:0; overflow:hidden; }
+    a-text { font: "mozillavr"; }
+  </style>
+</head>
+
+<body>
+  <a-scene embedded>
+
+    <!-- Layer belakang -->
+    <a-image src="belakang.png" position="0 0 -7" scale="7 5 1"></a-image>
+    <a-text value="RUANG BELAKANG"
+            position="0 -1 -6.5"
+            align="center"
+            color="#FFD700"
+            width="6">
+    </a-text>
+
+    <!-- Layer tengah -->
+    <a-image src="tengah.png" position="0 0 -4.5" scale="5 3.5 1"></a-image>
+    <a-text value="RUANG TENGAH"
+            position="0 -1 -4"
+            align="center"
+            color="#00FFFF"
+            width="5">
+    </a-text>
+
+    <!-- Layer depan -->
+    <a-image src="depan.png" position="0 0 -2.5" scale="4 3 1"></a-image>
+    <a-text value="RUANG DEPAN"
+            position="0 -1 -2"
+            align="center"
+            color="#FF69B4"
+            width="4">
+    </a-text>
+
+    <!-- Kamera dengan animation masuk -->
+    <a-camera position="0 0 8"
+      animation="property: position; to: 0 0 0; dur: 5000; easing: easeInOutQuad">
+    </a-camera>
+
+  </a-scene>
+</body>
+</html>
